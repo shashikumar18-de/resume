@@ -1,0 +1,147 @@
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{SHASHI KUMAR REDDY BARDHA} % Your name
+% You can merge both of these into a single line, if you do not have a website.
+\address{+49 15566286779 \\ Cottbus, Germany} 
+\address
+{\href{mailto:shashikumar18.de@gmail.com}{shashikumar18.de@gmail.com} \\ 
+\href{https://www.linkedin.com/in/shashikumarreddybardha/}{LinkedIn} \\
+\href{https://github.com/shashikumar18-de}{GitHub}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	OBJECTIVE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{OBJECTIVE}
+
+{Commercially driven Power Engineering Master’s student with hands-on experience in modular solar PV systems, battery energy storage (BESS), and techno-economic feasibility analysis. Strong at translating technical solutions into client value, supporting investment decisions, and collaborating with stakeholders. Motivated to contribute to sales growth, market validation, and the transition toward circular solar energy systems.}
+
+\end{rSection}
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+
+{\bf Master of Science in Power Engineering}, \hfill {Oct 2023 - Present}\\
+Brandenburg University of Technology \hfill \textit{Cottbus, Germany}
+
+{\bf Bachelor of Technology in Mechanical Engineering}, \hfill {Aug 2017 - Jun 2020}\\
+Vidya Jyothi Institute of Technology \hfill \textit{Hyderabad, India}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% TECHINICAL STRENGTHS	
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{SKILLS}
+
+% \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+% Technical Skills & A, B, C, D
+% \\
+% Soft Skills & A, B, C, D\\
+% XYZ & A, B, C, D\\
+% \end{tabular}\\
+% \end{rSection}
+
+\begin{rSection}{EXPERIENCE}
+
+\textbf{Working Student – Solar PV Engineering} \hfill Apr 2025 - Present\\
+eneryion GmbH \hfill \textit{Munich, Germany}
+\begin{itemize}
+\itemsep -3pt {}
+\item \textbf{PV System Design \& Performance Optimization:} Designed and simulated commercial and utility-scale PV systems using PV*SOL and PVsyst to maximize energy yield and project performance.
+\item \textbf{Client-Facing Technical Proposals:} Developed Agri-PV layouts, single-line diagrams, and investment-ready presentations supporting customer acquisition and project approvals.
+\item \textbf{Techno-Economic Feasibility Analysis:} Evaluated CAPEX, ROI, and system configurations to support client decision-making and business case development.
+\item \textbf{Stakeholder Coordination:} Worked closely with engineers, planners, and customers to translate technical requirements into actionable solutions.
+\item \textbf{Battery Energy Storage Optimization:} Built Python-based BESS sizing and dispatch models enabling peak shaving strategies and improved financial returns for clients.
+\end{itemize}
+
+\textbf{Planning \& Industrial Engineer} \hfill Jun 2021 - Jul 2023\\
+MRF Tyres Limited \hfill \textit{India}
+\begin{itemize}
+\itemsep -3pt {}
+\item \textbf{Process Optimization \& Cost Reduction:} Led efficiency initiatives delivering 30\% production growth and approximately \$1M in annual savings.
+\item \textbf{Data-Driven Business Support:} Implemented MES systems and analytical models to improve forecasting, planning, and operational performance.
+\item \textbf{Management Reporting:} Presented performance insights and improvement strategies to senior leadership.
+\item \textbf{Cross-Functional Collaboration:} Partnered with operations and supply chain teams to improve responsiveness and execution.
+\end{itemize}
+
+\textbf{Design Engineer} \hfill Mar 2021 - Apr 2021\\
+Visual Components \hfill \textit{India}
+\begin{itemize}
+\itemsep -3pt {}
+\item \textbf{3D Manufacturing Layout Design \& Optimization:}  Developed and optimized layouts using Visual Components and AutoCAD to improve operational efficiency.
+\item \textbf{Production Simulation \& Automation: }  Created and validated production simulations, enhancing workflow
+automation and reducing bottlenecks.
+\item \textbf{Digital Twin \& PLC Implementation:} Built and refined digital twin models for industrial systems and conducted PLC verification and offline programming to support automation improvements.
+\item \textbf{Cross-Functional Collaboration:} Partnered with engineers and clients to implement simulation-driven solutions, improving overall system performance.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{PROJECTS}
+\vspace{-1.25em}
+
+\item \textbf{Battery Energy Storage Optimization for Commercial \& Industrial Applications (Ongoing)}
+\begin{itemize}
+\item Developed Python-based PV–BESS optimization models for peak shaving and load shifting.
+\item Evaluated dispatch strategies using real load profiles and electricity tariff structures.
+\item Performed system performance and energy savings analysis for techno-economic assessment.
+\end{itemize}
+
+\item \textbf{Hybrid Composite Material Development  (Bachelor’s Project):}
+\begin{itemize}
+\item Designed sustainable composite materials and conducted mechanical performance testing.
+\item Analyzed experimental results to validate material behavior.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------
+% TECHINICAL STRENGTHS	
+%----------------------------------------------------------------------------------------
+\begin{rSection}{SKILLS}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+Renewable Energy Tools 
+& AutoCAD, PV*SOL, PVsyst \\
+
+Data \& Analysis 
+& Python (Pandas, NumPy, Matplotlib), Excel (advanced) \\
+
+Business Support 
+& Techno-economic analysis, feasibility studies, client presentations \\
+
+Software 
+& Microsoft Word, Excel, PowerPoint \\
+
+Soft Skills 
+& Communication, relationship-building, problem-solving, autonomy \\
+
+Languages 
+& English (C1), German (B1) \\
+\end{tabular}\\
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{Leadership} 
+% \begin{itemize}
+%     \item Admin for the \href{https://discord.com/invite/WWbjEaZ}{FAANGPath Discord community} with over 6000+ job seekers and industry mentors. Actively involved in facilitating online events, career conversations, and more alongside other admins and a team of volunteer moderators! 
+% \end{itemize}
+
+
+% \end{rSection}
+
+
+\end{document}
